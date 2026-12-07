@@ -68,7 +68,7 @@ data science student and software developer
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/2ea043/abdullah2036" alt="contribution chart" />
+  <img src="https://streak-stats.demolab.com?user=abdullah2036&theme=tokyonight&hide_border=true&background=00000000&ring=2ea043&fire=2ea043&currStreakLabel=2ea043" alt="streak stats" />
 </p>
 
 ### 💭 Dev Quote
